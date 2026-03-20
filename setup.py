@@ -13,7 +13,7 @@ setuptools.setup(
   url="https://github.com/rjbosca/dicomtools",
   packages=setuptools.find_packages(),
   install_requires=[
-    "pydicom==2.2.2"
+    "pydicom==2.4.5"
   ],
   classifiers=[
     "Programming Language :: Python :: 3",
